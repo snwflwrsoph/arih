@@ -1,0 +1,31 @@
+/*Font monospaced*/
+@import url('https://fonts.googleapis.com/css2?family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+/*Font korean*/
+@import url('https://fonts.googleapis.com/css2?family=Jua&display=swap');
+/*Font korean text*/
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap');
+/*Font normal texto*/
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+/*Font normal titulos*/
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+/*Font walmart*/
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-monospaced: "Source Code Pro", monospace;
+  --font-korean-title: "Jua", sans-serif;
+  --font-korean-text: "Noto Sans KR", sans-serif;
+  --font-normal-title: "Figtree", sans-serif;
+  --font-normal-text: "Roboto", sans-serif;
+  --font-walmart: "Outfit", sans-serif;
+
+  --color-arih-black: #010101;
+  --color-arih-cream: #fbefe0;
+  --color-walmart: #0053e2;
+}
+
+#root {
+  text-align: center;
+}
