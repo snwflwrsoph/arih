@@ -1,5 +1,6 @@
 import React from 'react';
 import {useNavigate} from "react-router-dom";
+import {useState, useEffect } from 'react';
 
 interface Props {
     text: string;
@@ -38,10 +39,20 @@ const NavLink:React.FC<Props> = ({text, to}) => {
 };
 
 const Navbar: React.FC = () => {
-    
+    // Change background color when scrolling
+    const [isScrolled, setIsScrolled] = useState(false);
+
+    useEffect(() => {
+        const handleScroll = () => {
+            setIsScrolled(window.scrollY > 50);
+        };
+        window.addEventListener('scroll', handleScroll);
+        return () => window.removeEventListener('scroll', handleScroll);
+    }, []);
+
     return(
         <div>
-            <nav className='relative bg-transparent px-8 py-3.5 flex justify-between items-center'>
+            <nav className={`fixed top-0 left-0 z-100 w-full px-8 py-3.5 flex justify-between items-center ${isScrolled ? 'bg-arih-black' : 'bg-transparent'}`}>
                 <div className='flex gap-5'>
                     <NavLink text="SHOP" to="/"/>
                     <NavLink text="OUR STORY" to="/"/>
